@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-25",
+  "category": "daily-dle-and-manga-trivia",
+  "entries": [
+    {
+      "name": "Avengerdle",
+      "url": "https://avengerdle.com/",
+      "llms_txt": "https://avengerdle.com/llms.txt",
+      "category": "Marvel / MCU Daily Guessing Game",
+      "guides": [
+        "https://avengerdle.com/avengerdle-deduction-tips",
+        "https://avengerdle.com/avengers-rosters-era",
+        "https://avengerdle.com/iconic-mcu-weapons"
+      ]
+    },
+    {
+      "name": "Eggdle",
+      "url": "https://eggdle.com/",
+      "llms_txt": "https://eggdle.com/llms.txt",
+      "category": "Cultural & Wildlife Daily Egg Guessing Game",
+      "guides": [
+        "https://eggdle.com/eggdle-5-column-solving-tactics",
+        "https://eggdle.com/faberge-imperial-easter-eggs-guide",
+        "https://eggdle.com/european-folk-egg-customs-tsougrisma"
+      ]
+    },
+    {
+      "name": "KagurabachiQuiz",
+      "url": "https://kagurabachiquiz.com/",
+      "daily_dle": "https://kagurabachiquiz.com/daily-dle",
+      "llms_txt": "https://kagurabachiquiz.com/llms.txt",
+      "category": "Kagurabachi Manga Trivia & Daily Dle",
+      "guides": [
+        "https://kagurabachiquiz.com/enchanted-blades-powers-guide",
+        "https://kagurabachiquiz.com/hard-kagurabachi-manga-trivia",
+        "https://kagurabachiquiz.com/chihiro-rokuhira-abilities"
+      ]
+    }
+  ]
+}
